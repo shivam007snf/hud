@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "helditemhud",
+  "version": "${version}",
+  "name": "Held Item HUD",
+  "description": "Shows the item in your main hand next to the crosshair, with adjustable size, position and rotation.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.helditemhud.HeldItemHud"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
